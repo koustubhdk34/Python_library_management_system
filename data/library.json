@@ -1,0 +1,14 @@
+{
+  "books": {
+    "book_58a637d5": {
+      "id": "book_58a637d5",
+      "title": "kdk",
+      "author": "kdk",
+      "year": 2022,
+      "copies_total": 11,
+      "copies_available": 11
+    }
+  },
+  "members": {},
+  "loans": {}
+}
